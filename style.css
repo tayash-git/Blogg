@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(Images/snow-7646952_1920.jpg);
+    backdrop-filter: blur(10px);
+    height: 100vh;
+}
+
+.content {
+    backdrop-filter: blur(1px);
+}
+
+.header {
+    color: white;
+    background-image: url("Images/detail.jpg");
+    display: grid;
+    grid-template-columns: 1fr 1fr 5fr;
+    text-align: center;
+    font-size: 40px;
+    height: 70px;
+    margin-bottom: 5%;
+    vertical-align: middle;
+}
+
+.profile{
+    background-image: url("Images/detail.jpg");
+    width: 400px;
+    margin: auto;
+    margin-top: 4%;
+    color: white;
+    text-align: center;
+    border-radius: 3%;
+    box-shadow: 10px 10px 10px rgb(80, 80, 80);
+}
+
+.pfp{
+    margin: auto;
+    border-radius: 50%;
+}
+
+.lowertxt {
+    font-weight: 100;
+}
